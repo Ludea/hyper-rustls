@@ -38,7 +38,7 @@ webpki-roots = { version = "1", optional = true }
 [dev-dependencies]
 cfg-if = "1"
 http-body-util = "0.1"
-hyper-util = { version = "https://github.com/Ludea/hyper-util", branch = "wasi_httpConnector", default-features = false, features = ["server-auto"] }
+hyper-util = { git = "https://github.com/Ludea/hyper-util", branch = "wasi_httpConnector", default-features = false, features = ["server-auto"] }
 rustls = { version = "0.23", default-features = false, features = ["tls12"] }
 tokio = { version = "1.0", features = ["io-std", "macros", "net", "rt-multi-thread"] }
 
